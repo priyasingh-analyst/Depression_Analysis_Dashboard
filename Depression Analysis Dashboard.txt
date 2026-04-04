@@ -2,7 +2,7 @@
 
  Overview
 Power BI dashboard analyzing depression severity and key 
-contributing factors among 5,642 individuals using 
+contributing factors among 209 individuals using 
 PHQ (Patient Health Questionnaire) scoring.
 
  Objective
@@ -33,10 +33,10 @@ Dashboard Pages
 
 
  Key Insights
--  Mild Depression is most common (40.18% — 2,267 individuals)
--  13.4% individuals identified as High Risk (756 people)
+-  Mild Depression is most common (40.19% — 84 individuals)
+-  13.4% individuals identified as High Risk (28 people)
 -  Feeling Down & Concentration Issues are top depression drivers
--  Severe Depression affects 270 individuals — immediate attention needed
+-  Severe Depression affects 10 individuals — immediate attention needed
 -  Overall depression rate = 76% — significant mental health concern
 
 
@@ -58,7 +58,7 @@ power-bi     → .pbix README.md
 
 
  Dataset
-- Records:** 5,642 individuals
+- Records:** 209 individuals
 - Features:** PHQ questions, severity scores, risk classification
 - Tool:** PHQ-9 Depression Screening Scale
 
